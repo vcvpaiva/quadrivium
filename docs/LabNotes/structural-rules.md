@@ -80,13 +80,13 @@ $$
 \AxiomC{$\Gamma \vdash B$}
 \RightLabel{$\land_m\mathrm{R}$}
 \BinaryInfC{$\Gamma, \Gamma \vdash A \land B$}
-\RightLabel{$\mathrm{C}^{*}$}
+\RightLabel{$\mathrm{C}$}
 \UnaryInfC{$\Gamma \vdash A \land B$}
 \end{prooftree}
 \qquad\qquad
 \begin{prooftree}
 \AxiomC{$\Gamma \vdash A$}
-\RightLabel{$\mathrm{W}^{*}$}
+\RightLabel{$\mathrm{W}$}
 \UnaryInfC{$\Gamma, \Delta \vdash A$}
 \AxiomC{$\Delta \vdash B$}
 \RightLabel{$\mathrm{W}^{*}$}
@@ -136,7 +136,7 @@ $$
 \end{prooftree}
 $$
 
-Without weakening and contraction none of these derivations goes through, and the two versions of the rules define two different connectives. Linear logic keeps both and gives them different names: the additive conjunction A & B with unit ⊤, and the multiplicative conjunction, or tensor, A ⊗ B with unit I [@girard1987]. The [IMLL entry](../../entries/imll.md) has only the multiplicative ones, and the IMLL(⊸) entry has neither.
+Without weakening and contraction none of these derivations goes through, and the two versions of the rules define two different connectives. Linear logic keeps both and gives them different names: the additive conjunction (called 'with') A & B with unit ⊤, and the multiplicative conjunction, or tensor, A ⊗ B with unit I [@girard1987]. The [IMLL entry](../../entries/imll.md) has only the multiplicative ones, and the IMLL(⊸) entry has neither.
 
 ## The categorical reading
 
