@@ -72,7 +72,69 @@ $$
 
 The units follow the same pattern. The additive truth ⊤ has the right rule Γ ⊢ ⊤ for every context Γ and no left rule, while the multiplicative truth I has the right rule ⊢ I, with empty context, and the left rule passing from Γ ⊢ C to Γ, I ⊢ C.
 
-In intuitionistic logic the two versions are interderivable, and each direction uses exactly one structural rule. Starting from the multiplicative right rule, two premises Γ ⊢ A and Γ ⊢ B give Γ, Γ ⊢ A ∧ B, and contraction applied to each formula of Γ gives the additive conclusion Γ ⊢ A ∧ B. Starting from the additive right rule, two premises Γ ⊢ A and Δ ⊢ B are first weakened to Γ, Δ ⊢ A and Γ, Δ ⊢ B, and the additive rule then gives Γ, Δ ⊢ A ∧ B. On the left the roles are the same: weakening turns Γ, A ⊢ C into Γ, A, B ⊢ C, so the additive left rules follow from the multiplicative one, and two additive steps turn Γ, A, B ⊢ C into Γ, A ∧ B, A ∧ B ⊢ C, so that contraction gives the multiplicative left rule. For the units, weakening applied to ⊢ I gives Γ ⊢ I for every Γ, and weakening is also what proves the left rule for I when I is read as ⊤.
+In intuitionistic logic the two versions are interderivable, and each direction uses exactly one structural rule. For the right rules, the additive rule follows from the multiplicative one by contraction, and the multiplicative rule follows from the additive one by weakening, where W\* and C\* stand for weakening or contraction applied once for each formula of the context:
+
+$$
+\begin{prooftree}
+\AxiomC{$\Gamma \vdash A$}
+\AxiomC{$\Gamma \vdash B$}
+\RightLabel{$\land_m\mathrm{R}$}
+\BinaryInfC{$\Gamma, \Gamma \vdash A \land B$}
+\RightLabel{$\mathrm{C}^{*}$}
+\UnaryInfC{$\Gamma \vdash A \land B$}
+\end{prooftree}
+\qquad\qquad
+\begin{prooftree}
+\AxiomC{$\Gamma \vdash A$}
+\RightLabel{$\mathrm{W}^{*}$}
+\UnaryInfC{$\Gamma, \Delta \vdash A$}
+\AxiomC{$\Delta \vdash B$}
+\RightLabel{$\mathrm{W}^{*}$}
+\UnaryInfC{$\Gamma, \Delta \vdash B$}
+\RightLabel{$\land_a\mathrm{R}$}
+\BinaryInfC{$\Gamma, \Delta \vdash A \land B$}
+\end{prooftree}
+$$
+
+On the left the roles of the two structural rules are the same. Weakening gives the additive left rules from the multiplicative one, and two additive steps followed by contraction give the multiplicative left rule:
+
+$$
+\begin{prooftree}
+\AxiomC{$\Gamma, A \vdash C$}
+\RightLabel{$\mathrm{W}$}
+\UnaryInfC{$\Gamma, A, B \vdash C$}
+\RightLabel{$\land_m\mathrm{L}$}
+\UnaryInfC{$\Gamma, A \land B \vdash C$}
+\end{prooftree}
+\qquad\qquad
+\begin{prooftree}
+\AxiomC{$\Gamma, A, B \vdash C$}
+\RightLabel{$\land_a\mathrm{L}_1$}
+\UnaryInfC{$\Gamma, A \land B, B \vdash C$}
+\RightLabel{$\land_a\mathrm{L}_2$}
+\UnaryInfC{$\Gamma, A \land B, A \land B \vdash C$}
+\RightLabel{$\mathrm{C}$}
+\UnaryInfC{$\Gamma, A \land B \vdash C$}
+\end{prooftree}
+$$
+
+For the units only weakening is needed. Weakening applied to the axiom for I gives the rule for ⊤ in every context, and it also gives the left rule for I when I is read as ⊤, while the right rule for I is the instance of the rule for ⊤ with empty context:
+
+$$
+\begin{prooftree}
+\AxiomC{}
+\RightLabel{$\mathrm{I}\mathrm{R}$}
+\UnaryInfC{$\vdash \mathrm{I}$}
+\RightLabel{$\mathrm{W}^{*}$}
+\UnaryInfC{$\Gamma \vdash \mathrm{I}$}
+\end{prooftree}
+\qquad\qquad
+\begin{prooftree}
+\AxiomC{$\Gamma \vdash C$}
+\RightLabel{$\mathrm{W}$}
+\UnaryInfC{$\Gamma, \top \vdash C$}
+\end{prooftree}
+$$
 
 Without weakening and contraction none of these derivations goes through, and the two versions of the rules define two different connectives. Linear logic keeps both and gives them different names: the additive conjunction A & B with unit ⊤, and the multiplicative conjunction, or tensor, A ⊗ B with unit I [@girard1987]. The [IMLL entry](../../entries/imll.md) has only the multiplicative ones, and the IMLL(⊸) entry has neither.
 
