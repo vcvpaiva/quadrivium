@@ -51,6 +51,8 @@ Dropping structural rules gives the substructural logics. Without weakening and 
 
 The modalities of linear logic reintroduce weakening and contraction for marked formulas, which is how linear logic recovers intuitionistic logic inside it. The `structural_rules` field of each entry records which of the three rules hold, and the entries themselves give only the rules specific to their logic.
 
+The lab note [Structural Rules Categorically](docs/LabNotes/structural-rules.md) explains why dropping weakening and contraction splits conjunction and truth into additive and multiplicative versions.
+
 ## Aims
 
 The atlas aims to make the landscape of Curry–Howard correspondences visible, including the places where it breaks. For each logic it records whether there is a type theory whose terms are its proofs, a category in which those terms are the morphisms of a free object, and a class of algebras for which the logic is complete, together with how strong each of the four maps between these facets is. Where a facet is missing, or a map is only partial, the gap is part of the data: the linear fragments already show that algebraizability in the sense of Blok and Pigozzi can fail while the other three maps hold perfectly.
