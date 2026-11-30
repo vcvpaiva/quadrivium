@@ -8,13 +8,14 @@ Lambek and Lawvere's contribution was the third leg, seeing a deductive system a
 
 The correspondence only makes sense once proofs are mathematical objects with a notion of identity, and the natural-deduction tradition supplies this. Prawitz proved that every natural-deduction derivation reduces to a normal form, one without detours where an introduction rule is immediately followed by the corresponding elimination [@prawitz1965]. He also proposed that two derivations should be identified exactly when they reduce to the same normal form, up to the expansions now called η [@prawitz1971]. Under the Curry–Howard correspondence, normalization becomes evaluation of terms and Prawitz's identity of proofs becomes βη-equality, which is in turn equality of morphisms in the free category.
 
-Martin-Löf took the correspondence as the foundation of a type theory rather than as an observation about one [@martinlof1984]. In his account the meaning of a connective is given by its introduction rules, and the elimination rules are justified because they take back no more than the introductions put in [@martinlof1996]. This is the same balance between introduction and elimination that makes Prawitz's normalization work, and it is a good first test for whether a logic is likely to have a Curry–Howard correspondence at all. 
+Martin-Löf took the correspondence as the foundation of a type theory rather than as an observation about one logic [@martinlof1984]. In his account the meaning of a connective is given by its introduction rules, and the elimination rules are justified because they take back no more than the introductions put in [@martinlof1996]. This is the same balance between introduction and elimination that makes Prawitz's normalization work, and it is a good first test for whether a logic is likely to have a Curry–Howard correspondence at all. 
 
-Martin-Löf's type theory, with dependent types, is the direction in which the atlas should eventually grow beyond propositional logic.
+Martin-Löf's type theory, with dependent types, is the direction in which the atlas should eventually grow beyond propositional logic. But the atlas starts with constructive and linear propositional logics.
 
 ## Structural rules
 
-Logics differ in their connectives, but many of the differences that matter for the correspondence lie in the structural rules, which say how hypotheses may be handled independently of what they mean. With sequents Γ ⊢ A, where Γ is a list of hypotheses, the three classical structural rules are exchange, weakening and contraction:
+Logics differ in their connectives, but many of the differences that matter for the correspondence lie in the structural rules, which say how hypotheses may be handled independently of what they mean. 
+With sequents Γ ⊢ A, where Γ is a list of hypotheses, the three classical structural rules are exchange, weakening, and contraction:
 
 $$
 \begin{prooftree}
@@ -37,7 +38,7 @@ $$
 $$
 
 Exchange says the order of hypotheses is irrelevant, weakening says a hypothesis may go unused, and contraction says a hypothesis may be used more than once. Each rule has a meaning on every facet of the atlas. 
-* In the type theory, exchange lets variables in a context be permuted, weakening allows λx.M where x does not occur in M, and contraction allows a variable to occur twice.
+* In the type theory, exchange lets variables in a context be permuted, weakening allows λx.M where x does not occur in M (the usual lambda-calculus as opposed to Church's original strict lambda-calculus), and contraction allows a variable to occur twice.
 * In the category, exchange is a symmetry A ⊗ B → B ⊗ A, weakening gives projections A ⊗ B → A, which makes the unit a terminal object, and contraction gives diagonals A → A ⊗ A. Fox showed that a symmetric monoidal category in which every object carries a suitably natural commutative comonoid, a diagonal together with a map to the unit, is cartesian [@fox1976], so weakening and contraction together turn the tensor into a product.
 
 * On the algebraic facet the same rules become order-theoretic conditions on a residuated structure, where a ⊗ b ≤ c holds exactly when the sequent A, B ⊢ C is provable.
