@@ -18,7 +18,7 @@ Quadrivium adds the type-theoretic and categorical facets and the maps between a
 
 The [introduction](INTRODUCTION.md) explains some of the mathematics behind the atlas, including the structural rules, and the [lab notes](docs/LabNotes/) work out the harder questions the entries raise.
 
-## Entries
+## Entry format
 
 Every entry is a Markdown file in `entries/`. It starts with a YAML header holding the structured data, followed by prose sections with the same names as the facets: Logic, Type theory, Algebra, Category and Correspondence. 
 The header is the part that becomes the dataset, so it should say briefly what the prose says in full. The `EPS` and `CAL` fields hold the identifiers of the corresponding entries in those databases.
