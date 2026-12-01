@@ -1,0 +1,55 @@
+bibliography: references.bib
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Quadrivium: a Curry–Howard Atlas"
+  navbar:
+    left:
+      - href: entries/index.md
+        text: Entries
+      - href: docs/LabNotes/index.md
+        text: Lab notes
+      - href: INTRODUCTION.md
+        text: Introduction
+    right:
+      - icon: github
+        href: https://github.com/vcvpaiva/quadrivium
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - text: Home
+        href: index.md
+      - text: Introduction
+        href: INTRODUCTION.md
+      - section: Entries
+        href: entries/index.md
+        contents:
+          - text: "IPL(→)"
+            href: entries/ipl-imp.md
+          - text: "IPL(→,∧)"
+            href: entries/ipl-imp-conj.md
+          - text: "IPL"
+            href: entries/ipl.md
+          - text: "IMLL(⊸)"
+            href: entries/imll-imp.md
+          - text: "LP"
+            href: entries/lp.md
+          - text: "IMLL"
+            href: entries/imll.md
+      - section: Lab notes
+        href: docs/LabNotes/index.md
+        contents:
+          - text: Structural Rules Categorically
+            href: docs/LabNotes/structural-rules.md
+          - text: When is a logic algebraizable?
+            href: https://github.com/vcvpaiva/quadrivium/blob/main/docs/LabNotes/algebraizable.pdf
+
+format:
+  html:
+    css: styles.css
+    html-math-method: mathjax
+    toc: true
