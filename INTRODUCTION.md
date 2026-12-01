@@ -37,11 +37,16 @@ $$
 \end{prooftree}
 $$
 
-Exchange says the order of hypotheses is irrelevant, weakening says a hypothesis may go unused, and contraction says a hypothesis may be used more than once. Each rule has a meaning on every facet of the atlas. 
-* In the type theory, exchange lets variables in a context be permuted, weakening allows λx.M where x does not occur in M (the usual lambda-calculus as opposed to Church's original strict lambda-calculus), and contraction allows a variable to occur twice.
-* In the category, exchange is a symmetry A ⊗ B → B ⊗ A, weakening gives projections A ⊗ B → A, which makes the unit a terminal object, and contraction gives diagonals A → A ⊗ A. Fox showed that a symmetric monoidal category in which every object carries a suitably natural commutative comonoid, a diagonal together with a map to the unit, is cartesian [@fox1976], so weakening and contraction together turn the tensor into a product.
+Exchange says the order of hypotheses is irrelevant, weakening says a hypothesis may go unused, and contraction says a hypothesis may be used more than once. Each rule has a meaning on every facet of the atlas.
 
-* On the algebraic facet the same rules become order-theoretic conditions on a residuated structure, where a ⊗ b ≤ c holds exactly when the sequent A, B ⊢ C is provable.
+* In the type theory, exchange lets variables in a context be permuted, weakening allows λx.M where x does not occur in M (the usual lambda-calculus as opposed to Church's original strict lambda-calculus), and contraction allows a variable to occur twice.
+  
+* In the category facet, exchange is a symmetry of the tensor product A ⊗ B → B ⊗ A, weakening gives projections
+  A ⊗ B → A, which makes the unit a terminal object, and contraction gives diagonals A → A ⊗ A. Fox showed that a symmetric monoidal category in which every object carries a suitably natural commutative comonoid, a diagonal together with a map to the unit, is cartesian [@fox1976], so weakening and contraction together turn the tensor into a product.
+
+* On the algebraic facet the same rules become order-theoretic conditions on a residuated structure, where
+  a ⊗ b ≤ c holds exactly when the sequent A, B ⊢ C is provable.
+  
   * Exchange makes ⊗ commutative.
   * Weakening applied to the axiom A ⊢ A gives A, B ⊢ A, so a ⊗ b ≤ a, and with b = 1 this says the unit is the top element.
   * Contraction applied to A, A ⊢ A ⊗ A gives A ⊢ A ⊗ A, so a ≤ a ⊗ a.
