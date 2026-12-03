@@ -19,6 +19,7 @@ website:
         href: https://github.com/vcvpaiva/quadrivium
   sidebar:
     style: docked
+    collapse-level: 3
     search: true
     contents:
       - text: Home
@@ -28,18 +29,22 @@ website:
       - section: Entries
         href: entries/index.md
         contents:
-          - text: "IPL(→)"
-            href: entries/ipl-imp.md
-          - text: "IPL(→,∧)"
-            href: entries/ipl-imp-conj.md
-          - text: "IPL"
-            href: entries/ipl.md
-          - text: "IMLL(⊸)"
-            href: entries/imll-imp.md
-          - text: "LP"
-            href: entries/lp.md
-          - text: "IMLL"
-            href: entries/imll.md
+          - section: Intuitionistic
+            contents:
+              - text: "IPL(→)"
+                href: entries/ipl-imp.md
+              - text: "IPL(→,∧)"
+                href: entries/ipl-imp-conj.md
+              - text: "IPL(→,∧,∨)"
+                href: entries/ipl.md
+          - section: Intuitionistic linear
+            contents:
+              - text: "IMLL(⊸)"
+                href: entries/imll-imp.md
+              - text: "IMLL(⊸,⊗)"
+                href: entries/imll.md
+              - text: "FILL(⊸,⊗,⅋)"
+                href: entries/fill-mult.md
       - section: Lab notes
         href: docs/LabNotes/index.md
         contents:

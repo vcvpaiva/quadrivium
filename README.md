@@ -4,7 +4,7 @@ The atlas is also published as a website at https://vcvpaiva.github.io/quadriviu
 
 ![The Curry–Howard correspondence](curry-howard.png)
 
-**[Index of entries](entries/)**: [IPL(→)](entries/ipl-imp.md) · [IPL(→,∧)](entries/ipl-imp-conj.md) · [IPL](entries/ipl.md) · [IMLL(⊸)](entries/imll-imp.md) · [LP](entries/lp.md) · [IMLL](entries/imll.md)
+**[Index of entries](entries/)**: [IPL(→)](entries/ipl-imp.md) · [IPL(→,∧)](entries/ipl-imp-conj.md) · [IPL(→,∧,∨)](entries/ipl.md) · [IMLL(⊸)](entries/imll-imp.md) · [IMLL(⊸,⊗)](entries/imll.md) · [FILL(⊸,⊗,⅋)](entries/fill-mult.md)
 
 The Curry–Howard correspondence says that proofs are programs and propositions are types, and the Lawvere/Lambek part of the story adds that both are morphisms and objects of a suitable category. 
 
