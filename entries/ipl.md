@@ -1,7 +1,7 @@
 ---
 id: ipl
 name: Intuitionistic propositional logic
-short: IPL
+short: IPL(→,∧,∨)
 status: full correspondence
 bibliography: ../references.bib
 logic:

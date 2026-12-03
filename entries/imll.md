@@ -1,7 +1,7 @@
 ---
 id: imll
 name: Intuitionistic multiplicative linear logic
-short: IMLL
+short: IMLL(⊸,⊗)
 status: full correspondence on three sides; algebraizability open
 bibliography: ../references.bib
 logic:
@@ -91,7 +91,7 @@ $$
 (\mathsf{let}\ M\ \mathsf{be}\ x \otimes y\ \mathsf{in}\ N)\ P = \mathsf{let}\ M\ \mathsf{be}\ x \otimes y\ \mathsf{in}\ (N\ P)
 $$
 
-Since no variable is ever duplicated, each β-step strictly decreases the size of a term, so for the fragment with linear implication alone normalization terminates in a number of steps bounded by the size of the term. This simple bound does not survive the addition of tensors: the commuting conversions for ⊗ and I do not decrease size, and Maria Emilia Maietti, Eike Ritter and de Paiva showed that bounding normalization becomes much harder once tensors are present [@maiettietal2002].
+Since no variable is ever duplicated, each β-step strictly decreases the size of a term, so for the fragment with linear implication alone normalization terminates in a number of steps bounded by the size of the term. This simple bound does not survive the addition of tensors: the commuting conversions for ⊗ and I do not decrease size, and Maria Emilia Maietti, de Paiva and Eike Ritter showed that bounding normalization becomes much harder once tensors are present [@maiettietal2002].
 
 ## Algebra
 
@@ -110,6 +110,12 @@ A symmetric monoidal closed category has a tensor product ⊗ with unit I, symme
 Three maps of the square are as strong as for IPL, and the fourth depends on the choice of consequence relation. Between logic and type theory the Curry–Howard isomorphism is a bijection between linear natural-deduction proofs and linear terms, with normalization, including commuting conversions, as reduction. Between type theory and category the correspondence is an equivalence, since the term model is the free symmetric monoidal closed category. Between category and algebra the map is the posetal reflection, because a lineale is exactly a symmetric monoidal closed partial order. Between logic and algebra the logic is sound and complete for lineales, with the free lineale as Lindenbaum–Tarski algebra, while algebraizability in the Blok–Pigozzi sense is recorded as open.
 
 Removing weakening and contraction changes the categorical facet from cartesian to monoidal closure. The tensor of a symmetric monoidal closed category has no projections A ⊗ B → A or diagonals A → A ⊗ A in general, and those are exactly the categorical forms of the two missing structural rules.
+
+## Lambek calculus with permutation
+
+Removing the unit I from this entry gives the Lambek calculus with permutation, LP. Lambek's original calculus has two implications, one looking left and one looking right, because word order matters in a sentence [@lambek1958], and adding permutation makes the two coincide. Van Benthem proposed the resulting calculus as the logic of semantic types for categorial grammar, where proofs give the meanings of sentences as linear λ-terms [@vanbenthem1991]. The four facets of LP are those of IMLL with the unit left out: the linear λ-calculus without the unit type, commutative residuated partially ordered semigroups, and, since there is no unit to interpret the empty context, symmetric closed multicategories rather than monoidal categories. Lambek introduced multicategories precisely to model deductive systems of this kind, with morphisms from a non-empty list of objects to a single object [@lambek1969].
+
+Whether the unit is wanted depends on the linguistic application. Lambek's calculus requires every sequent to have a non-empty antecedent, and the reason is linguistic: an adjective such as "interesting" has type n/n, and if the empty sequence were allowed it would have type n/n as well, so that from "very interesting book" the grammar would also accept "very book". The unit stands for the empty sequence, so it cannot be added while this restriction is kept. Other analyses need the unit, among them the displacement calculus of Morrill, Valentín and Fadda, which uses it to handle discontinuous constituents [@morrilletal2011]. Both systems are therefore in use in categorial grammar, which is why LP is recorded here as a variant rather than dropped.
 
 ## References
 

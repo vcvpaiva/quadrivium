@@ -6,7 +6,7 @@ status: full correspondence on three sides; not algebraizable
 bibliography: ../references.bib
 logic:
   name: Implicational fragment of IMLL (BCI logic)
-  EPS: TODO
+  EPS: TODO            # EPS entry for BCI logic, if there is one
   presentations: [natural deduction, sequent calculus, Hilbert system with axioms B, C and I]
   connectives: [⊸]
   structural_rules: [exchange]
@@ -19,16 +19,16 @@ type_theory:
   equality_decidable: yes
 algebra:
   name: BCI-algebras
-  CAL: TODO
+  CAL: TODO            # CAL entry for BCI-algebras
   kind: quasivariety
   algebraizable: no      # Blok–Pigozzi 1989, Theorem 5.9; BCI-algebras algebraize an extension
 category_theory:
-  name: TODO           # models of linear explicit substitutions
+  name: Models of linear explicit substitutions (Ghani, de Paiva and Ritter)
   free_object: syntactic model of the linear λ-calculus modulo βη
 correspondence:
   logic-type_theory:    { status: isomorphism }
   type_theory-category: { status: equivalence }
-  category-algebra:     { status: TODO }
+  category-algebra:     { status: open }   # expected to be the posetal reflection, not yet checked
   logic-algebra:        { status: partial }
 ---
 
@@ -38,7 +38,7 @@ This entry stands to [IMLL](imll.md) as the implicational fragment of IPL stands
 
 ## Logic
 
-Formulas are built from propositional atoms with ⊸ alone. Natural deduction has the rules ⊸I and ⊸E of the IMLL entry, with contexts split between premises. The Hilbert-style presentation has modus ponens with the axioms B, (B ⊸ C) ⊸ ((A ⊸ B) ⊸ (A ⊸ C)), C, (A ⊸ (B ⊸ C)) ⊸ (B ⊸ (A ⊸ C)), and I, A ⊸ A, which is why this logic is also known as BCI logic. Exchange is present, and weakening and contraction are absent.
+Formulas are built from propositional atoms with ⊸ alone. Natural deduction has the rules ⊸I and ⊸E of the IMLL entry, with contexts split between premises. The Hilbert-style presentation has modus ponens with the axioms B, (B ⊸ C) ⊸ ((A ⊸ B) ⊸ (A ⊸ C)), C, (A ⊸ (B ⊸ C)) ⊸ (B ⊸ (A ⊸ C)), and I, A ⊸ A, which is why this logic is also known as BCI logic. Exchange is the only [structural rule](../INTRODUCTION.md#structural-rules) that holds; weakening and contraction are absent.
 
 ## Type theory
 
@@ -60,7 +60,7 @@ Without a tensor, a context of linear hypotheses cannot be interpreted as a sing
 
 ## Correspondence
 
-Three of the four maps are as strong as in the intuitionistic case. Between logic and type theory the Curry–Howard isomorphism is a bijection between linear natural-deduction proofs and linear terms. Between type theory and category, the models of Ghani, de Paiva and Ritter are sound and complete. Between logic and algebra the correspondence is partial: BCI logic is not algebraizable in the sense of Blok and Pigozzi, and BCI-algebras algebraize an extension of it. The map between category and algebra should be the posetal reflection, as in the intuitionistic case.
+Three of the four maps are as strong as in the intuitionistic case. Between logic and type theory the Curry–Howard isomorphism is a bijection between linear natural-deduction proofs and linear terms. Between type theory and category, the models of Ghani, de Paiva and Ritter are sound and complete. Between logic and algebra the correspondence is partial: BCI logic is not algebraizable in the sense of Blok and Pigozzi, and BCI-algebras algebraize an extension of it. The map between category and algebra is expected to be the posetal reflection, as in the intuitionistic case, but this has not yet been checked for these models, and it is recorded as open.
 
 ## References
 
